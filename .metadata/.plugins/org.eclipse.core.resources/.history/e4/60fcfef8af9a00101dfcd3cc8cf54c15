@@ -1,0 +1,18 @@
+package magazine.model.service;
+
+import org.apache.ibatis.session.SqlSession;
+
+import com.mg.java.common.Template;
+
+import magazine.model.dao.ManagerDao;
+import magazine.model.vo.Manager;
+
+public class ManagerService {
+	ManagerDao md = new ManagerDao();
+	public void login(Manager manager) {
+		SqlSession sqlSession = Template.getSqlSession();
+		Manager manager = md.login(sqlSession,manager);
+		
+	}
+
+}

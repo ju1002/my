@@ -1,0 +1,9 @@
+package magazine.model.service;
+
+import magazine.model.dao.ManagerDao;
+import magazine.model.vo.Manager;
+
+public class ManagerService {
+	ManagerDao md = new ManagerDao();
+
+}

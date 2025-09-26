@@ -1,0 +1,5 @@
+package com.mg.java.controller;
+
+public class LoginController {
+
+}

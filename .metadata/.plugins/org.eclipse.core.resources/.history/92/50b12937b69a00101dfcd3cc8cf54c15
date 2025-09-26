@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+  PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+  "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+  
+  <mapper namespace="magazineMapper">
+  	 <select id="login"
+  	 			resultType="com.kh.mg.member.model.vo.Manager"
+  	 			parameterType="com.kh.mg.member.model.vo.Manager">
+  	 	SELECT
+  	 		   MANAGER_NO managerNo
+  	 		 , MANAGER_ID managerId
+  	 		 , MANAGER_PWD managerPwd
+  	 		 , MANAGER_NAME managerName
+  	 		 , PHONE phone
+  	 		 , EMAIL email
+  	 		 , ADDRESS address
+  	 		 , ENROLLDATE
+  	 		 , MODIFYDATE
+  	 		 , STATUS
+  	 		 
+  	 	  FROM
+  	 	      TB_MANAGER
+  	 	 WHERE
+  	 	 		MANAGER_ID = #{managerId}
+  	 	   AND
+  	 	   		MANAGER_PWD = #{managerPwd}
+  	 	   AND
+  	 	       STATUS='Y'
+  	 	       
+  	</select>
+  
+  </mapper>

@@ -1,0 +1,27 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+    pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>웰컴파일</title>
+</head>
+<body>
+<!-- 
+회원 서비스 
+로그인/로그아웃/회원가입(아이디 중복체크),내정보 조회(마이페이지),내 정보 변경, 비번 변경,구독관리
+콘텐츠 서비스 
+기사목록 조회 , 기사 상세보기, 기사 카체고리별 필터(패션 뷰티 문화 셀럽 등)
+기사 검색,가기사 좋아요 댓글기능
+
+이벤트 및 프로모션 서비스
+이벤트 목록,응모하기 , 이벤트 당첨자 발표
+
+광고 및 제휴 서비스
+배너 광고 , 파트너 콘텐츠 등록 광고
+
+ -->
+
+
+</body>
+</html>

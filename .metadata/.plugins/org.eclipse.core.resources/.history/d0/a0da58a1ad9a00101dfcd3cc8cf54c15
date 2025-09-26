@@ -1,0 +1,6 @@
+package magazine.model.service;
+
+public class ManagerService {
+	Manager mg = new ManagerDao();
+
+}

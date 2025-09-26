@@ -1,0 +1,6 @@
+package magazine.model.dao;
+
+public class ManagerDao {
+	
+
+}
